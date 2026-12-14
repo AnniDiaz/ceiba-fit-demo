@@ -320,7 +320,7 @@ a{color:#c8f169}a:hover{color:#e4ff9e}
 
 <div style="background: #1c1c19; border: 1px solid #2e2e28; border-radius: 26px; padding: 20px; display: flex; gap: 16px; align-items: center">
 <svg width="112" height="112" sc-camel-view-box="0 0 25 25" role="img" aria-label="Código QR de ingreso, ejemplo" style="background: #f3f2ec; border-radius: 10px; padding: 6px; flex-shrink: 0">
-<sc-for list="{{qr}}" as="q" hint-placeholder-count="120"><rect x="{{q.x}}" y="{{q.y}}" width="1" height="1" fill="#14160c"></rect></sc-for>
+<sc-for list="{{qr}}" as="q" hint-placeholder-count="120"><rect sc-camel-x="{{q.x}}" sc-camel-y="{{q.y}}" width="1" height="1" fill="#14160c"></rect></sc-for>
 </svg>
 <div style="display: flex; flex-direction: column; gap: 6px"><strong style="font-size: 16px">Tu código de ingreso</strong><span style="font-size: 13px; line-height: 1.45; color: #bdbbb1">Muéstralo en recepción. Cambia cada día.</span></div>
 </div>
@@ -406,7 +406,7 @@ a{color:#c8f169}a:hover{color:#e4ff9e}
 <nav style="flex: 0 0 auto; background: #1a1a17; border-top: 1px solid #2e2e28; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 6px 6px 10px">
 <sc-for list="{{tabs}}" as="t" hint-placeholder-count="4">
 <button sc-camel-on-click="{{t.pick}}" aria-pressed="{{t.on}}" style="background: transparent; border: 0; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 8px 0; min-height: 56px; color: {{t.color}}; font: 600 11px Inter, Arial, sans-serif">
-<svg width="22" height="22" sc-camel-view-box="0 0 22 22" aria-hidden="true"><path d="{{t.icon}}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<svg width="22" height="22" sc-camel-view-box="0 0 22 22" aria-hidden="true"><path sc-camel-d="{{t.icon}}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
 <span>{{t.label}}</span>
 </button>
 </sc-for>
